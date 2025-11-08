@@ -1,0 +1,90 @@
+.totales-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  color: white;
+}
+
+.totales-title {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.totales-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.totales-item {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.totales-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.totales-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.totales-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.totales-value-positive {
+  color: #10b981;
+}
+
+.totales-value-negative {
+  color: #ef4444;
+}
+
+.totales-count {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.totales-loading {
+  text-align: center;
+  padding: 2rem;
+  opacity: 0.8;
+}
+
+.balance-positive {
+  background: rgba(16, 185, 129, 0.2);
+}
+
+.balance-negative {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+@media (max-width: 768px) {
+  .totales-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .totales-value {
+    font-size: 1.5rem;
+  }
+}
+
