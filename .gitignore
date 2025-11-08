@@ -86,12 +86,7 @@ Icon
 .directory
 .Trash-*
 
-# ============================================
-# IDEs y Editores
-# ============================================
-# Cursor
-.cursor/
-.cursorrules
+
 # VS Code
 .vscode/
 !.vscode/settings.json

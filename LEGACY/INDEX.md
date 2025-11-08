@@ -14,6 +14,16 @@ LEGACY/
 
 ### 2025-11-08
 
+#### Documentación: Actualización de README.md
+- **Fecha**: 2025-11-08
+- **Changelog**: [`changelogs/2025-11-08_14-55-00-update-readme.md`](changelogs/2025-11-08_14-55-00-update-readme.md)
+- **Archivos Afectados**:
+  - `README.md` (reescrito completamente)
+- **Tipo**: Documentation
+- **Descripción**: Se actualizó el README.md principal para reflejar correctamente el proyecto de Finanzas Personales, incluyendo información sobre Yarn, LEGACY/, .gitignore y funcionalidades actuales.
+
+---
+
 #### Configuración: Creación de .gitignore
 - **Fecha**: 2025-11-08
 - **Changelog**: [`changelogs/2025-11-08_14-51-55-create-gitignore.md`](changelogs/2025-11-08_14-51-55-create-gitignore.md)
